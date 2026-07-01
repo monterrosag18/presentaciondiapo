@@ -19,6 +19,7 @@ http://127.0.0.1:5174/
 
 - `src/story.ts`: chapters, voice-over text, speaker notes, and metric bindings.
 - `public/story-images/`: generated 3D images for each scene.
+- `public/videos/presentacion.mp4`: Riwi video used in the story intro.
 - `docs/intro-script.md`: speaker script for rehearsal.
 - `docs/hook-pitch-intro.md`: separate spoken intro pitch for the presenter.
 

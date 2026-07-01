@@ -49,6 +49,11 @@ app.innerHTML = `
         <span data-metric></span>
       </div>
     </section>
+    <section class="video-stage" data-video-stage aria-label="Presentation video">
+      <div class="video-frame">
+        <video data-video controls playsinline preload="metadata"></video>
+      </div>
+    </section>
     <aside class="notes" data-notes>
       <strong>Speaker note</strong>
       <p data-note></p>
@@ -76,6 +81,8 @@ const el = {
   notes: document.querySelector<HTMLElement>('[data-notes]')!,
   live: document.querySelector<HTMLElement>('[data-live]')!,
   dots: document.querySelector<HTMLElement>('[data-dots]')!,
+  videoStage: document.querySelector<HTMLElement>('[data-video-stage]')!,
+  video: document.querySelector<HTMLVideoElement>('[data-video]')!,
 }
 
 function metricText(metric?: MetricKey) {
@@ -127,6 +134,17 @@ function render(animate = false, direction = 1) {
   el.title.textContent = chapter.title
   el.line.textContent = chapter.line
   el.narration.textContent = chapter.narration
+  if (chapter.video) {
+    if (el.video.getAttribute('src') !== chapter.video) {
+      el.video.src = chapter.video
+      if (chapter.poster) el.video.poster = chapter.poster
+      el.video.load()
+    }
+    el.videoStage.dataset.visible = 'true'
+  } else {
+    el.video.pause()
+    el.videoStage.dataset.visible = 'false'
+  }
   el.counter.textContent = `${String(index + 1).padStart(2, '0')} / ${String(chapters.length).padStart(2, '0')}`
   el.metric.textContent = metricText(chapter.metric)
   el.note.textContent = chapter.note

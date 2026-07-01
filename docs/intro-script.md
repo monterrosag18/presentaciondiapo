@@ -86,6 +86,16 @@ B612 does not replace the human story.
 
 It helps Riwi see it, guide it, and make it grow.
 
+## 9. Final Video / Demo Bridge
+
+Now the story becomes real.
+
+The Little Prince has seen the planet, the rose, the fox, the journey, the problem, and the map.
+
+Now it is time to see this universe in motion.
+
+This is the bridge from the story into the demo.
+
 ## Transition to Demo
 
 Now that the story is open, let us enter the platform and see how this universe works in real life.

@@ -7,6 +7,8 @@ export type Chapter = {
   line: string
   narration: string
   image: string
+  video?: string
+  poster?: string
   note: string
   metric?: MetricKey
 }
@@ -96,6 +98,19 @@ export const chapters: Chapter[] = [
       'So we built B612: one connected universe where boards, sprints, projects, ceremonies, roses, and Talent Passport work with real data. The goal is not to replace the human story, but to help Riwi see it, guide it, and make it grow.',
     image: '/story-images/08-solution.png',
     note: 'This is where you hand off to the product explanation. B612 is the compass: real data, clear journeys, better decisions.',
+    metric: 'projects',
+  },
+  {
+    id: 'demo',
+    kicker: 'Final Scene',
+    title: 'Now the story becomes real',
+    line: 'Let us move from the tale into the demo.',
+    narration:
+      'The Little Prince has seen the planet, the rose, the fox, the journey, the problem, and the map. Now it is time to see this universe in motion: Riwi, B612, and the real experience we are about to present.',
+    image: '/story-images/02-riwi-origen.png',
+    video: '/videos/presentacion.mp4',
+    poster: '/story-images/02-riwi-origen.png',
+    note: 'Use this as the final bridge. After a few seconds of video, hand off into the live demo or the next presenter.',
     metric: 'projects',
   },
 ]
