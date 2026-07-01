@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.codex-run/
+.env
+*.log
+contact-sheet.jpg
+tsconfig.tsbuildinfo
